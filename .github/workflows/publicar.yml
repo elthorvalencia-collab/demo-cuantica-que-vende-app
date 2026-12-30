@@ -1,4 +1,4 @@
-name: Publicar Demo Cuántica que Vende v1.0
+name: Publicar Demo Cuántica que Vende v1.1
 
 on:
   push:
@@ -50,13 +50,13 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
 
-      - name: Publicar APK Android v1.0
+      - name: Publicar APK Android v1.1
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.0
-          name: Demo Cuántica que Vende v1.0
+          tag_name: v1.1
+          name: Demo Cuántica que Vende v1.1
           body: |
-            Descarga para Android de la Demo Cuántica que Vende v1.0.
+            Descarga para Android de la Demo Cuántica que Vende v1.1.
             Demo de 90 segundos en 3 actos para negocios de Tampico, Ciudad Madero y Altamira: Grover encuentra la llave entre 4,096, Shor factoriza 15/21/35 en vivo y semáforo post-cuántico de 8 sistemas con certificado con nombre y QR, reporte PDF y póster para WhatsApp.
             Paquete: revisión gratis, Migración Esencial $499, Negocio Protegido $1,499 y Monitoreo $199/mes, editables solo por el dueño. Códigos de regalo para familia, panel con PIN y pase libre, intro oficial Héctor Valencia v22.4 y circuitos listos para IBM Quantum sin gastar minutos.
             © 2026 Héctor Valencia. Demo educativa honesta: no rompe llaves reales ni sustituye una auditoría profesional. Gratis en prueba; cobro por confirmar.
