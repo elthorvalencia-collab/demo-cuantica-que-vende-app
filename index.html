@@ -82,7 +82,7 @@ footer{text-align:center;color:var(--mut);font-size:14px;padding:22px 14px 8px}
 <script src="hv-intro.js" data-auto="on" data-sound="off"></script>
 <header>
   <div class="logo">⚛️</div>
-  <div><h1>Demo Cuántica que Vende</h1><div class="sub">Escudo Post-Cuántico HV · v1.1</div></div>
+  <div><h1>Demo Cuántica que Vende</h1><div class="sub">Escudo Post-Cuántico HV · v1.2</div></div>
   <div class="sp"></div>
   <button class="iconbtn" onclick="toggleGrande()" aria-label="Letra grande">A+</button>
   <button class="iconbtn" onclick="abrirOwner()" aria-label="Panel del dueño">👑</button>
@@ -188,7 +188,10 @@ footer{text-align:center;color:var(--mut);font-size:14px;padding:22px 14px 8px}
   <div class="card">
     <h3>🛰️ Circuitos listos para IBM Quantum</h3>
     <p class="small">Preparados para el <b>Open Plan gratis (10 min cada 28 días)</b>. La cuenta de Héctor ya está <b>confirmada en vivo</b> (plan Open, máquinas ibm_kingston e ibm_fez de 156 qubits). Cada corrida en hardware real se hace solo con su orden, gastando segundos; el token jamás va por chat ni dentro de la app: se guarda solo en la caja segura.</p>
-    <p><span class="pill g">✅ Cuenta IBM Open: confirmada</span> <span class="pill b">Saldo al confirmar: 9.96 de 10 min</span></p>
+    <p><span class="pill g">✅ Cuenta IBM Open: confirmada</span> <span class="pill b">🏆 Grover real: 989/1,024 en la llave |11⟩ (96.6%)</span></p>
+    <div class="card" style="margin-top:10px"><h3>🏆 Resultado real en ibm_kingston · 30 dic 2026</h3>
+    <p class="small">Grover de 2 qubits buscando la llave <b>|11⟩</b>, 1,024 disparos en la computadora cuántica real de IBM (156 qubits). Conteos tal cual salieron, con ruido real:</p>
+    <p class="small">|11⟩ <b>989</b> · |01⟩ 22 · |10⟩ 13 · |00⟩ 0 — la llave correcta concentró el <b>96.6%</b> en una sola iteración. Uso: 0.04 de 10 minutos. Job <code>dcqogugq40ec73fuijig</code>, completado.</p></div>
     <h4>1) Grover 2 qubits (el más barato en minutos)</h4>
     <pre id="codeGrover"></pre>
     <button class="btn" style="width:100%" onclick="copiarTexto(document.getElementById('codeGrover').textContent,'Código Grover copiado ✅')">📋 Copiar código Grover</button>
