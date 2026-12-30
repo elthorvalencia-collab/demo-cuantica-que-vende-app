@@ -2,13 +2,15 @@
 © 2026 Héctor Valencia.
 
 Circuitos **listos** para IBM Quantum Open Plan (gratis, 10 min cada 28 días),
-pero **no se gasta ningún minuto** hasta que la cuenta de Héctor esté
-confirmada disponible. Por defecto todo corre en simulador local:
+La cuenta de Héctor ya está **confirmada en vivo** (plan Open, ibm_kingston e
+ibm_fez de 156 qubits; saldo 9.96 de 10 min al confirmar, 2026-12-30). Aun así,
+por defecto todo corre en simulador local y el hardware real solo se usa con
+orden concreta de Héctor:
 
     python grover_2q.py     # simulador, 0 minutos
     python shor_15.py       # simulador, 0 minutos
 
-Hardware real solo cuando Héctor lo ordene, con su token en variable de
+Hardware real solo cuando Héctor lo ordene para este proyecto, con su token en variable de
 entorno `IBM_QUANTUM_TOKEN` guardado en la caja segura — nunca por chat,
 nunca en el código:
 

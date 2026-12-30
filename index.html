@@ -82,7 +82,7 @@ footer{text-align:center;color:var(--mut);font-size:14px;padding:22px 14px 8px}
 <script src="hv-intro.js" data-auto="on" data-sound="off"></script>
 <header>
   <div class="logo">⚛️</div>
-  <div><h1>Demo Cuántica que Vende</h1><div class="sub">Escudo Post-Cuántico HV · v1.0</div></div>
+  <div><h1>Demo Cuántica que Vende</h1><div class="sub">Escudo Post-Cuántico HV · v1.1</div></div>
   <div class="sp"></div>
   <button class="iconbtn" onclick="toggleGrande()" aria-label="Letra grande">A+</button>
   <button class="iconbtn" onclick="abrirOwner()" aria-label="Panel del dueño">👑</button>
@@ -187,15 +187,15 @@ footer{text-align:center;color:var(--mut);font-size:14px;padding:22px 14px 8px}
   </div>
   <div class="card">
     <h3>🛰️ Circuitos listos para IBM Quantum</h3>
-    <p class="small">Preparados para el <b>Open Plan gratis (10 min cada 28 días)</b> cuando la cuenta de Héctor esté confirmada. <b>No se gasta ningún minuto</b> hasta ese momento. El token jamás va por chat ni dentro de la app: se guarda solo en la caja segura.</p>
-    <p><span class="pill y">⏳ Cuenta IBM: por confirmar</span> <span class="pill b">Minutos gastados: 0</span></p>
+    <p class="small">Preparados para el <b>Open Plan gratis (10 min cada 28 días)</b>. La cuenta de Héctor ya está <b>confirmada en vivo</b> (plan Open, máquinas ibm_kingston e ibm_fez de 156 qubits). Cada corrida en hardware real se hace solo con su orden, gastando segundos; el token jamás va por chat ni dentro de la app: se guarda solo en la caja segura.</p>
+    <p><span class="pill g">✅ Cuenta IBM Open: confirmada</span> <span class="pill b">Saldo al confirmar: 9.96 de 10 min</span></p>
     <h4>1) Grover 2 qubits (el más barato en minutos)</h4>
     <pre id="codeGrover"></pre>
     <button class="btn" style="width:100%" onclick="copiarTexto(document.getElementById('codeGrover').textContent,'Código Grover copiado ✅')">📋 Copiar código Grover</button>
     <h4>2) Shor 15 compilado (circuito chico conocido)</h4>
     <pre id="codeShor"></pre>
     <button class="btn" style="width:100%" onclick="copiarTexto(document.getElementById('codeShor').textContent,'Código Shor copiado ✅')">📋 Copiar código Shor</button>
-    <p class="small">Ruta segura: 1) practicar en simulador local · 2) Héctor crea/confirma su cuenta Open gratis él mismo · 3) token solo en caja segura · 4) corrida chica en hardware real · 5) comparar simulador vs. hardware y anotar en bitácora. Honesto: hardware real trae ruido; el resultado se reporta tal cual salga.</p>
+    <p class="small">Ruta segura: 1) practicar en simulador local · 2) cuenta Open de Héctor ya confirmada en vivo · 3) token solo en caja segura · 4) corrida chica en hardware real · 5) comparar simulador vs. hardware y anotar en bitácora. Honesto: hardware real trae ruido; el resultado se reporta tal cual salga.</p>
   </div>
   <button class="btn" style="width:100%" onclick="go('inicio')">🏠 Inicio</button>
 </section>
@@ -3022,7 +3022,7 @@ function correrSimulador(){
  $("simOut").innerHTML='<div class="finding g"><b>⚛️ Simulador local — resultado ahora:</b><br>'+
  "Grover 12 qubits: "+opt+" pasos, probabilidad "+(p*100).toFixed(1)+"% de dar con la llave entre 4,096.<br>"+
  "Shor miniatura: 15="+s15.f1+"×"+s15.f2+" · 21="+s21.f1+"×"+s21.f2+" · 35="+s35.f1+"×"+s35.f2+".<br>"+
- '<span class="small">Minutos IBM gastados: 0. Hardware real cuando la cuenta Open de Héctor esté confirmada.</span></div>';
+ '<span class="small">Cuenta IBM Open confirmada en vivo. Hardware real solo con orden de Héctor, gastando segundos por corrida.</span></div>';
  beep(1046,.2);
 }
 
