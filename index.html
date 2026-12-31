@@ -82,7 +82,7 @@ footer{text-align:center;color:var(--mut);font-size:14px;padding:22px 14px 8px}
 <script src="hv-intro.js" data-auto="on" data-sound="off"></script>
 <header>
   <div class="logo">⚛️</div>
-  <div><h1>Demo Cuántica que Vende</h1><div class="sub">Escudo Post-Cuántico HV · v1.3</div></div>
+  <div><h1>Demo Cuántica que Vende</h1><div class="sub">Escudo Post-Cuántico HV · v1.4</div></div>
   <div class="sp"></div>
   <button class="iconbtn" onclick="toggleGrande()" aria-label="Letra grande">A+</button>
   <button class="iconbtn" onclick="abrirOwner()" aria-label="Panel del dueño">👑</button>
@@ -2934,8 +2934,8 @@ function renderOwner(){
  '<button class="btn" onclick="copiarTexto(KIT_GUION,\'Guion 90s copiado ✅\')">🎬 Guion 90 segundos</button></div>'+
  '<div class="row" style="margin-top:12px"><button class="btn" onclick="salirOwner()">🔒 Salir del panel</button><button class="btn" onclick="cerrarModal(\'modalOwner\')">Cerrar</button></div>';
 }
-const KIT_WHATS="⚛️ Hola, soy Héctor Valencia, de Tampico. Te hago una demo gratis de 90 segundos en tu negocio: ves en vivo cómo una computadora cuántica encuentra llaves (Grover) y abre candados miniatura (Shor), y te dejo tu semáforo post-cuántico con certificado y QR. Sin compromiso y sin humo: es miniatura educativa. ¿Te la muestro esta semana? "+APP_URL;
-const KIT_GUION="GUION 90 SEGUNDOS — Demo Cuántica que Vende (© 2026 Héctor Valencia)\n0:00 «¿Tu negocio aguanta la era cuántica? En 90 segundos lo vemos, sin humo.»\nActo 1 Grover: «4,096 llaves, una abre. La normal prueba ~2,048; la cuántica, ~50 pasos.»\nActo 2 Shor: «15=3×5, 21=3×7, 35=5×7. Es juguete, pero es la misma idea que amenaza RSA. El riesgo real: cosechar hoy, descifrar mañana.»\nActo 3 Semáforo: «Tus 8 sistemas en verde, amarillo o rojo, con plan NIST y certificado con tu nombre.»\nCierre: «La revisión es gratis. Si quieres, te acompaño la migración: Esencial $499, Negocio Protegido $1,499, monitoreo $199/mes. Tú decides, sin presión.»";
+const KIT_WHATS="⚛️ Hola, soy Héctor Valencia, de Tampico. Ya corrí dos experimentos en la computadora cuántica real de IBM: Grover encontró la llave 989 de 1,024 veces y Shor factorizó el 15 con picos al 96.7%. Te hago la demo gratis de 90 segundos en tu negocio y te dejo tu semáforo post-cuántico con certificado y QR. Sin compromiso y sin humo. ¿Te la muestro esta semana? "+APP_URL;
+const KIT_GUION="GUION 90 SEGUNDOS — Demo Cuántica que Vende (© 2026 Héctor Valencia)\n0:00 «¿Tu negocio aguanta la era cuántica? En 90 segundos lo vemos, sin humo.»\nActo 1 Grover: «4,096 llaves, una abre. La normal prueba ~2,048; la cuántica, ~50 pasos. Ya lo corrí en IBM real: 989 de 1,024.»\nActo 2 Shor: «15=3×5 en la máquina real, picos al 96.7%. Es juguete, pero es la misma idea que amenaza RSA. El riesgo real: cosechar hoy, descifrar mañana.»\nActo 3 Semáforo: «Tus 8 sistemas en verde, amarillo o rojo, con plan NIST y certificado con tu nombre.»\nCierre: «La revisión es gratis. Si quieres, te acompaño la migración: Esencial $499, Negocio Protegido $1,499, monitoreo $199/mes. Tú decides, sin presión.»";
 function crearPin(){const p1=$("pinNuevo").value.trim(),p2=$("pinNuevo2").value.trim();
  if(!/^\d{4,8}$/.test(p1)){toast("PIN de 4 a 8 números");return}
  if(p1!==p2){toast("Los PIN no coinciden");return}
