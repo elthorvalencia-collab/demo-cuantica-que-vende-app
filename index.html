@@ -82,7 +82,7 @@ footer{text-align:center;color:var(--mut);font-size:14px;padding:22px 14px 8px}
 <script src="hv-intro.js" data-auto="on" data-sound="off"></script>
 <header>
   <div class="logo">⚛️</div>
-  <div><h1>Demo Cuántica que Vende</h1><div class="sub">Escudo Post-Cuántico HV · v1.2</div></div>
+  <div><h1>Demo Cuántica que Vende</h1><div class="sub">Escudo Post-Cuántico HV · v1.3</div></div>
   <div class="sp"></div>
   <button class="iconbtn" onclick="toggleGrande()" aria-label="Letra grande">A+</button>
   <button class="iconbtn" onclick="abrirOwner()" aria-label="Panel del dueño">👑</button>
@@ -192,6 +192,9 @@ footer{text-align:center;color:var(--mut);font-size:14px;padding:22px 14px 8px}
     <div class="card" style="margin-top:10px"><h3>🏆 Resultado real en ibm_kingston · 30 dic 2026</h3>
     <p class="small">Grover de 2 qubits buscando la llave <b>|11⟩</b>, 1,024 disparos en la computadora cuántica real de IBM (156 qubits). Conteos tal cual salieron, con ruido real:</p>
     <p class="small">|11⟩ <b>989</b> · |01⟩ 22 · |10⟩ 13 · |00⟩ 0 — la llave correcta concentró el <b>96.6%</b> en una sola iteración. Uso: 0.04 de 10 minutos. Job <code>dcqogugq40ec73fuijig</code>, completado.</p></div>
+    <div class="card" style="margin-top:10px"><h3>🔓 Shor 15 real en ibm_kingston · 30 dic 2026</h3>
+    <p class="small">Búsqueda de periodo con a=7, N=15, 7 qubits y 1,024 disparos en la máquina real. Picos tal cual salieron:</p>
+    <p class="small"><b>000: 259 · 010: 232 · 100: 274 · 110: 225</b> — el <b>96.7%</b> en las fases 0, 1/4, 1/2 y 3/4 → periodo <b>r=4</b> → factores <b>3 × 5 = 15</b>. Ruido real: 34 conteos fuera de pico. Uso: 0.04 de 10 minutos. Job <code>dcqqmmu0csbc73fio4rg</code>, completado.</p></div>
     <h4>1) Grover 2 qubits (el más barato en minutos)</h4>
     <pre id="codeGrover"></pre>
     <button class="btn" style="width:100%" onclick="copiarTexto(document.getElementById('codeGrover').textContent,'Código Grover copiado ✅')">📋 Copiar código Grover</button>
